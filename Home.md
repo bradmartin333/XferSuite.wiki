@@ -14,3 +14,7 @@
 
 ![iconmonstr-gear-10-16](https://user-images.githubusercontent.com/19335151/153930164-516189be-e17a-4ee8-b111-24428b3b4d6f.png)
  Click on an active app window to tinker with settings. Click the update banner to go to the download site.
+
+***
+
+Documentation requests, feature requests and bug reports can be added at by creating a GitHub account and adding them [on the Issues tab.](https://github.com/bradmartin333/XferSuite/issues)
