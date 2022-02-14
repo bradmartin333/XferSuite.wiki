@@ -1,1 +1,1 @@
-Documentation requests, feature requests and bug reports can be added at by creating a GitHub account and adding them [on the Issues tab.](https://github.com/bradmartin333/XferSuite/issues)
+Click images to go to video. Documentation requests, feature requests and bug reports can be added at by creating a GitHub account and adding them [on the Issues tab.](https://github.com/bradmartin333/XferSuite/issues)
