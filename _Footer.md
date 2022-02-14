@@ -4,4 +4,4 @@ Click images under headings with the
 
 Documentation/feature requests and bug reports can be added at by:
 1. Creating a GitHub account and adding them [on the Issues tab.](https://github.com/bradmartin333/XferSuite/issues)
-2. Emailing bradmartin333@gmail.com
+2. Emailing brad.martin@xdisplay.com
