@@ -1,1 +1,2 @@
-Coming Soon!
+### Remove Individual Points From File
+[![Remove Individual Points From File](https://user-images.githubusercontent.com/19335151/153933899-b9460d59-3710-43f1-aa2e-49060ea3c1bc.jpg)](https://user-images.githubusercontent.com/19335151/153933380-12401ff1-c978-4ac8-9f68-da9da682d889.mp4)
