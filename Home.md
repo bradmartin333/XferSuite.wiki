@@ -13,4 +13,4 @@
  [Excel doesn't seem to have a native tool for flipping and rotating grids of data. This is the solution!](https://github.com/bradmartin333/XferSuite/wiki/Map-Flip)
 
 ![iconmonstr-gear-10-16](https://user-images.githubusercontent.com/19335151/153930164-516189be-e17a-4ee8-b111-24428b3b4d6f.png)
- Click on an active app window to tinker with settings. Click the update banner to go to the download site.
+ Click on an active app window to tinker with settings. Update app when a new version is available.
