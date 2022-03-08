@@ -28,8 +28,8 @@
 6. Press the Copy button in XferPrint and then the Add button in 10Zone Calibration Generator
 
 # Updating Calibration
-1. Copy the current 1D calibration file
-2. Append the file with the copied output of the generator
+1. Backup the current calibration files in a .zip
+2. Append the current 1D calibration file with the copied output of the generator
 3. Save the file
 4. Load the new file as the current 1D calibration file
 5. Reset controller and home all stages
