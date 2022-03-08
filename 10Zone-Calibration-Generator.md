@@ -25,3 +25,15 @@
 4. Load the new file as the current 1D calibration file
 5. Reset controller and home all stages
 5. Verify that stages are better calibrated
+
+## Fine Tuning
+The values in the calibration file are found by creating a best fit line.
+The NW and NE X-Coordinate vs. ZC-Coordinate trendline is used to fit the X axis edges:
+
+> Assume stage range of 300X by 400Y
+
+> val = b for X = 0
+
+> val = (m*300)+b for X = 300
+
+Knowing this, the calibration values can be tweaked to offset the error introduced by the subjective focal plane when saving positions.
