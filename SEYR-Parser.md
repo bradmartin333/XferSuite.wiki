@@ -1,3 +1,4 @@
+### Smart Sort
 When the smart sort button 
 ![iconmonstr-idea-11-16](https://user-images.githubusercontent.com/19335151/160832358-4e3d7b27-0338-48ec-8925-9b2f49f5b328.png) 
 is clicked:
