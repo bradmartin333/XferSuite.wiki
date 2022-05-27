@@ -1,5 +1,15 @@
 ## Find this tool in the Advanced Tools menu of XferSuite
 
+### Example Usage
+
+`IF Pass OPER 0 POW 3`
+
+![image](https://user-images.githubusercontent.com/19335151/170742912-1661f489-50c2-4499-9da8-5473cb914486.png)
+
+`DELETE 27 IN 0`
+
+![image](https://user-images.githubusercontent.com/19335151/170743066-42d189c6-aeba-4d5e-87e8-77abcd775797.png)
+
 ### COLS
 `COLS` prints the header (If available), the column indices and if the column is numerical
 
@@ -36,13 +46,3 @@
 ### OPER
 * `OPER 2 + 3.14` adds 3.12 to the column index 2 for all active rows
 * Available operators are `ADD`, `SUB`, `MUL`, `DIV`, `MOD`, `POW`, `RND`
-
-### Example Usage
-
-`IF Pass OPER 0 POW 3`
-
-![image](https://user-images.githubusercontent.com/19335151/170742912-1661f489-50c2-4499-9da8-5473cb914486.png)
-
-`DELETE 27 IN 0`
-
-![image](https://user-images.githubusercontent.com/19335151/170743066-42d189c6-aeba-4d5e-87e8-77abcd775797.png)
