@@ -26,7 +26,7 @@
 
 ### IF
 * `IF` and `IFEX` behaves just like the above commands 
-* `XIF' and 'XIFEX' behave the same, but act as inverse
+* `XIF` and `XIFEX` behave the same, but act as inverse
 * When matched by an `IF`, `IFEX`, `XIF`, or `XIFEX`, the row is activates
 
 ### EVAL
