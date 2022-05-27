@@ -11,3 +11,7 @@
 
 ![iconmonstr-gear-10-16](https://user-images.githubusercontent.com/19335151/153930164-516189be-e17a-4ee8-b111-24428b3b4d6f.png)
  Click on an active app window to tinker with settings. Click blue button to update when a new version is available.
+
+Advanced Tools:
+* [Data Filtering](https://github.com/bradmartin333/XferSuite/wiki/Data-Filtering)
+* [Map Flip](https://github.com/bradmartin333/XferSuite/wiki/Map-Flip)
