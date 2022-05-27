@@ -36,8 +36,10 @@
 
 ### IF
 * `IF` and `IFEX` behaves just like the above commands 
-* `XIF` and `XIFEX` behave the same, but act as inverse
-* When matched by an `IF`, `IFEX`, `XIF`, or `XIFEX`, the row is activates
+* When matched by `IF` or `IFEX` the row is activates
+
+### NOT
+* `NOT` and `NOTEX` behaves just like `IF` but inverse
 
 ### EVAL
 * `EVAL 2 GR 3.14` activates rows where the value in column index 2 is greater than 3.14
