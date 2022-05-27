@@ -1,4 +1,4 @@
-## Please report any issues regarding this app
+## Find this tool in the Advanced Tools menu of XferSuite
 
 ### COLS
 `COLS` prints the header (If available), the column indices and if the column is numerical
