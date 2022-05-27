@@ -39,22 +39,6 @@
 
 ### Example Usage
 
-```
-0	a	s	d	f
-1	a	s	d	f
-1.1	a	s	d	g
-```
+`IF Pass OPER 0 POW 3 DELETE 27 IN 0`
 
-`REPLACE .1 NULL`
-
-```
-0	a	s	d	f
-1	a	s	d	f
-1	a	s	d	g
-```
-
-`DELETE 1`
-
-```
-0	a	s	d	f
-```
+![image](https://user-images.githubusercontent.com/19335151/170742632-b9e73879-6446-421d-9c6e-dcc76726b9d3.png)
