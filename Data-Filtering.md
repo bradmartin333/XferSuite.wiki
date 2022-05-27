@@ -39,6 +39,10 @@
 
 ### Example Usage
 
-`IF Pass OPER 0 POW 3 DELETE 27 IN 0`
+`IF Pass OPER 0 POW 3`
 
-![image](https://user-images.githubusercontent.com/19335151/170742632-b9e73879-6446-421d-9c6e-dcc76726b9d3.png)
+![image](https://user-images.githubusercontent.com/19335151/170742912-1661f489-50c2-4499-9da8-5473cb914486.png)
+
+`DELETE 27 IN 0`
+
+![image](https://user-images.githubusercontent.com/19335151/170743066-42d189c6-aeba-4d5e-87e8-77abcd775797.png)
