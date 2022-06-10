@@ -1,1 +1,15 @@
-Coming Soon!
+### Rescoring Features
+
+https://user-images.githubusercontent.com/19335151/173110216-7c0d87ef-7156-4bc9-83ad-6848fe5a9de4.mp4
+
+### Managing Criteria
+
+https://user-images.githubusercontent.com/19335151/173110622-c66d1316-581e-4271-9478-a12f3b0b0939.mp4
+
+### Plotting
+
+https://user-images.githubusercontent.com/19335151/173110768-6c6ad98c-17af-488c-a518-71f5a5016512.mp4
+
+### Criteria Usage Example
+
+https://user-images.githubusercontent.com/19335151/173110884-7200c58d-b8af-410e-9b7d-49f0e4382ac5.mp4
