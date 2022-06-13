@@ -48,3 +48,17 @@
 ### OPER
 * `OPER 2 + 3.14` adds 3.12 to the column index 2 for all active rows
 * Available operators are `ADD`, `SUB`, `MUL`, `DIV`, `MOD`, `POW`, `RND`
+
+### FIRST
+* Deletes all but the first item in the dataset
+
+### LAST
+* Deletes all but the last item in the dataset
+
+### BETWEEN
+* `BETWEEN` deletes all between the first and last items in the dataset
+* `BETWEEN 2` deletes all between the second and last items in the dataset
+* `BETWEEN 2 4` deletes all between the second and (2+4+1)th item in the dataset (`Data = Data.Skip(a).Take(b).ToList()`)
+
+***
+The down arrow clears the entry box and the up arrow loads the last valid command
