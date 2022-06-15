@@ -62,3 +62,5 @@
 
 ***
 The down arrow clears the entry box and the up arrow loads the last valid command
+
+The following strings are ignored for user convenience: `row`, `col`, `(`, `)`
