@@ -5,3 +5,4 @@
 ### [Criteria Usage Example](https://user-images.githubusercontent.com/19335151/173110884-7200c58d-b8af-410e-9b7d-49f0e4382ac5.mp4)
 ### Tips and Tricks
 * Overlay feature geometry in the image scroller (Accessed by clicking a histogram bar in the image rescoring form) by having exactly 1 feature with images saved and that feature having the criteria string `img`
+* Shift + Click the `Plot` button to bring the `Region Browser` to front without replotting
