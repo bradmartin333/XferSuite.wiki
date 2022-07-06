@@ -32,7 +32,8 @@
 * `REPLACE 3.14 999 IN 2` replaces any appearance of `3.14` with `999` in column index 2 for active rows
 * `REPLACEEX 3.14 999` replaces any exact appearance of `3.14` with `999` for active rows
 * `REPLACEEX 3.14 999 IN 2` replaces any exact appearance of `3.14` with `999` in column index 2 for active rows
-* Use `NULL` for empty
+* `REPLACE ANY 999 IN 2` replaces anything in column index 2 with 999 for active rows (Can only use `ANY` for specified columns)
+* Use `NULL` for empty like this `REPLACE ANY NULL IN 2`
 
 ### IF
 * `IF` and `IFEX` behaves just like the above commands 
