@@ -6,3 +6,4 @@
 ### Tips and Tricks
 * Overlay feature geometry in the image scroller (Accessed by clicking a histogram bar in the image rescoring form) by having exactly 1 feature with images saved and that feature having the criteria string `img`
 * Shift + Click the `Plot` button to bring the `Region Browser` to front without replotting
+* Try out arrow keys in the `Inspection Routine` window
