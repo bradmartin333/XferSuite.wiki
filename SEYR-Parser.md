@@ -7,3 +7,10 @@
 * Overlay feature geometry in the image scroller (Accessed by clicking a histogram bar in the image rescoring form) by having exactly 1 feature with images saved and that feature having the criteria string `img`
 * Shift + Click the `Plot` button to bring the `Region Browser` to front without replotting
 * Try out arrow keys in the `Inspection Routine` window
+### Hotkeys
+* Ctrl + A = select all (natural binding)
+* Ctrl + Shift + A = check all
+* Ctrl + D = deselect all
+* Ctrl + Shift + D = uncheck all
+* G = group features (does not apply to criteria)
+* Shift + G = group redundant features (does not apply to criteria)
