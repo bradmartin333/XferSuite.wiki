@@ -12,5 +12,3 @@
 * Ctrl + Shift + A = check all
 * Ctrl + D = deselect all
 * Ctrl + Shift + D = uncheck all
-* G = group features (does not apply to criteria)
-* Shift + G = group redundant features (does not apply to criteria)
